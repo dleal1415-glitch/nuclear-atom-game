@@ -1,0 +1,161 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ece1f7"><title>النموذج النووي للذرة</title><meta property="og:type" content="website"><meta property="og:title" content="النموذج النووي للذرة"><meta property="og:description" content="لعبة مراجعة تفاعلية في ست محطات. افتح البطاقة للبدء مباشرة."><meta name="description" content="لعبة تفاعلية من ٤٠ سؤالًا عن النموذج النووي للذرة، منها ١٠ أسئلة مصوّرة."><style>
+*{box-sizing:border-box}:root{--navy:#0b202d;--ink:#142d3c;--muted:#425f6a;--line:#d3e3e6;--green:#076754;--ice:#edf5f5}body{margin:0;background:var(--ice);color:var(--ink);font:1rem/1.65 system-ui,-apple-system,Tahoma,Arial,sans-serif}main{margin:auto;max-width:1060px;padding:clamp(12px,3vw,32px)}header{isolation:isolate;position:relative;overflow:hidden;background:linear-gradient(120deg,#123a46,#0b202d 62%);color:white;border-radius:25px;padding:clamp(20px,5vw,44px)}header svg{position:absolute;width:230px;height:230px;bottom:-69px;left:-23px;opacity:.29;z-index:-1}h1{font-size:clamp(1.9rem,6vw,3.3rem);line-height:1.25;margin:.16em 0 .24em}h2{line-height:1.4;margin:0}.kicker{font-weight:800;color:#a3ead4}header p{color:#e8f7f5;margin:0}.progress{display:flex;align-items:center;gap:12px;max-width:480px;margin-top:19px}.progress strong{white-space:nowrap}progress{width:100%;height:11px;accent-color:#67e4b9;display:block}#map,#play{margin-top:18px}.grid{margin-top:11px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}button{font:inherit;cursor:pointer;color:inherit}button:focus-visible{outline:3px solid #1d68b2;outline-offset:3px}.station{text-align:right;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:10px;min-height:156px;padding:14px 16px;background:white;border:1px solid var(--line);border-radius:17px;box-shadow:0 6px 16px #1239440b}.station:hover{border-color:#3a8575;background:#f8fefa}.station svg{width:59px;height:59px}.station strong{font-size:1.1rem}.station span{font-size:.9rem;color:var(--muted)}.station.done{border-color:#64a896}.panel{background:#fff;border:1px solid var(--line);border-radius:19px;padding:clamp(14px,4vw,27px)}.pel{display:flex;align-items:center;gap:10px}.pel svg{width:42px;height:42px;flex:none}.options{display:grid;gap:8px;margin:15px 0}.option,.action{border:1px solid #a8c1ca;border-radius:12px;padding:10px 13px;min-height:46px;background:#fff}.option{text-align:right}.option:hover:not(:disabled),.action:hover{background:#edf9f6}.option.bad{background:#fff2ed;border-color:#cf8e7d}.option.good{background:#dff4e7;border-color:#69b29c}.option:disabled{cursor:default}.action.primary{background:var(--green);color:#fff;font-weight:750;border-color:var(--green)}.controls{display:flex;gap:8px;flex-wrap:wrap}.feedback{margin:0 0 13px;border-radius:11px;padding:9px 12px;background:#eaf7f2;font-weight:700}.feedback:empty,[hidden]{display:none!important}.feedback.retry{background:#fff2e9}.qnum{font-size:.9rem;color:var(--muted);font-weight:700;margin:12px 0 3px}.callout{margin:15px 0}.foot{text-align:center;color:var(--muted);margin-top:23px}@media(max-width:670px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.station{padding:12px;min-height:140px}.station strong{font-size:1rem}.station svg{width:49px;height:49px}}@media(max-width:330px){.grid{grid-template-columns:1fr}}
+.visual-q{margin:12px 0;border:1px solid #c9dee7;border-radius:15px;background:#f5f9fc;padding:5px 10px 9px;overflow:hidden}.visual-q svg{display:block;width:100%;height:auto;max-width:270px;margin:auto}.visual-q.one-v svg{width:min(100%,252px)}.diagram-pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.diagram-pair>div{min-width:0;text-align:center}.fig-tag{display:inline-block;margin-top:5px;padding:0 10px;background:#e3eef4;border-radius:999px;font-weight:750}.diagram-legend{display:flex;flex-wrap:wrap;justify-content:center;gap:5px 15px;font-size:.875rem;margin:2px 0 0}.diagram-legend span{white-space:nowrap}.chip{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;color:#fff;line-height:1}.chip.proton{background:#aa344a}.chip.neutron{background:#4a6475}.chip.electron{background:#165b9d}
+:root{color-scheme:light;--navy:#35224b;--ink:#2b2137;--muted:#5c4b6c;--line:#d9cbe6;--green:#634282;--ice:#f6f2fb;--mauve:#ece1f7;--accent:#7652a2}
+body{background:radial-gradient(ellipse at 12% 0,#eee3f7 0,transparent 39%),#f8f5fb}
+header{background:linear-gradient(115deg,#eae0f5 0%,#f4edf9 68%,#faf7fc 100%);border:1px solid #d7c7e6;border-radius:22px;color:var(--navy);padding-inline-start:clamp(20px,5vw,45px);padding-inline-end:clamp(205px,28vw,305px)}
+header::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-2;background:repeating-linear-gradient(0deg,transparent 0 23px,#6c489508 23px 24px),repeating-linear-gradient(90deg,transparent 0 23px,#6c489508 23px 24px);mask-image:linear-gradient(90deg,#000,transparent 70%)}
+.kicker{color:#644182;font-size:.9rem;font-weight:800;letter-spacing:.015em}header p{color:#574166}header .atom-hero{position:absolute;left:clamp(10px,3vw,43px);top:50%;bottom:auto;transform:translateY(-50%);width:clamp(178px,24vw,245px);height:auto;opacity:1;z-index:-1;overflow:visible;pointer-events:none}
+.progress{color:#4c3369}.progress progress{appearance:none;border:0;background:#dfd1ed;border-radius:99px;overflow:hidden;height:9px}.progress progress::-webkit-progress-bar{background:#dfd1ed;border-radius:99px}.progress progress::-webkit-progress-value{background:#7851a6;border-radius:99px}.progress progress::-moz-progress-bar{background:#7851a6;border-radius:99px}
+.panel,.station{border-color:var(--line);box-shadow:0 5px 16px #35204809}.station{position:relative;overflow:hidden;background:linear-gradient(145deg,#fff 60%,#f6effb);transition:background .18s,border-color .18s,transform .18s}.station:hover{border-color:#9775b4;background:#f8f1fd;transform:translateY(-2px)}.station.done{border-color:#8c6fa5}.station strong,.pel{color:#493064}
+.option,.action{border-color:#cbbad9}.option:hover:not(:disabled),.action:hover{background:#f1e8f8;border-color:#8c6fab}.action.primary{background:#634282;border-color:#634282;color:#fff}.action.primary:hover{background:#4b3068;border-color:#4b3068}.option.good{background:#e3f2ea;border-color:#83af9a}.option.bad{background:#fff0ee;border-color:#c88785}.feedback{background:#e9f4ee;color:#245e48}.feedback.retry{background:#fff0e8;color:#773c30}
+.visual-q{background:#faf7fd;border-color:#dccee9}.fig-tag{background:#eee4f7;color:#4b326a}.diagram-legend{color:#49385a}.foot{color:#574666}.atom-rest{display:none}
+#play .qnum,#play #questionTitle,#play .visual-q{animation:appear-atom .22s ease-out both}@keyframes appear-atom{from{opacity:.35;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:670px){header{padding:17px 15px 16px;padding-inline-end:15px}header .atom-hero{width:102px;left:10px;top:9px;transform:none;opacity:.66}header h1,header p,header .kicker{position:relative;margin-inline-end:94px}header h1{font-size:clamp(1.35rem,5.6vw,2rem);margin-top:.19em}header p{font-size:.88rem}.progress{margin-top:12px}}
+@media(max-width:330px){header .atom-hero{width:74px}header h1,header p,header .kicker{margin-inline-end:66px}}
+@media(prefers-reduced-motion:reduce){.atom-motion{display:none}.atom-rest{display:block}#play .qnum,#play #questionTitle,#play .visual-q{animation:none}.station{transition:none}.station:hover{transform:none}}
+
+</style></head><body><main>
+<header><svg class="atom-hero" viewBox="0 0 300 225" aria-hidden="true"><defs><radialGradient id="atomHalo"><stop stop-color="#c3a7dc" stop-opacity=".6"/><stop offset="1" stop-color="#e7d9f3" stop-opacity="0"/></radialGradient><linearGradient id="protonShade" x2=".7" y2="1"><stop stop-color="#dbaad6"/><stop offset="1" stop-color="#a365a1"/></linearGradient><linearGradient id="neutronShade" x2=".7" y2="1"><stop stop-color="#d3c1ef"/><stop offset="1" stop-color="#8f75bf"/></linearGradient></defs><ellipse cx="150" cy="112" rx="105" ry="87" fill="url(#atomHalo)"/><g fill="none" stroke="#8b68b0" stroke-opacity=".62" stroke-width="1.7"><ellipse cx="150" cy="112" rx="111" ry="42"/><ellipse cx="150" cy="112" rx="111" ry="42" transform="rotate(56 150 112)"/><ellipse cx="150" cy="112" rx="111" ry="42" transform="rotate(-56 150 112)"/></g><g stroke="#f5eefb" stroke-width="2"><circle cx="138" cy="97" r="15.5" fill="url(#neutronShade)"/><circle cx="161" cy="97" r="15.5" fill="url(#protonShade)"/><circle cx="130" cy="116" r="14.5" fill="url(#protonShade)"/><circle cx="170" cy="116" r="14.5" fill="url(#neutronShade)"/><circle cx="149" cy="128" r="15.5" fill="url(#neutronShade)"/><circle cx="149" cy="110" r="14.5" fill="url(#protonShade)"/></g><g fill="#634482" stroke="white" stroke-width="1.5"><g class="atom-motion"><circle r="5.5"><animateMotion dur="11s" repeatCount="indefinite" path="M39 112a111 42 0 1 0 222 0a111 42 0 1 0 -222 0"/></circle><g transform="rotate(56 150 112)"><circle r="5"><animateMotion begin="-4s" dur="15s" repeatCount="indefinite" path="M39 112a111 42 0 1 0 222 0a111 42 0 1 0 -222 0"/></circle></g><g transform="rotate(-56 150 112)"><circle r="4.8"><animateMotion begin="-6s" dur="17s" repeatCount="indefinite" path="M39 112a111 42 0 1 0 222 0a111 42 0 1 0 -222 0"/></circle></g></g><g class="atom-rest"><circle cx="39" cy="112" r="5.5"/><circle cx="212" cy="204" r="5"/><circle cx="211" cy="20" r="4.8"/></g></g></svg><div class="kicker">لعبة مراجعة تفاعلية</div><h1>النموذج النووي للذرة</h1><p>أجب عن السؤال لتبدأ رحلتك داخل الذرة.</p><div class="progress"><strong id="score" aria-live="polite"></strong><progress id="bar" max="40" value="0" aria-label="الأسئلة المكتملة"></progress></div></header>
+<section id="map"><h2 tabindex="-1" id="mapTitle">محطات اللعبة</h2><div class="grid" id="grid"></div><p class="callout" id="win" hidden>أحسنت! أكملت المحطات الست وأجبت عن جميع الأسئلة. 🏆</p><button class="action callout" id="reset" hidden>ابدأ جولة جديدة</button></section>
+<section id="play" class="panel" hidden aria-labelledby="questionTitle"></section>
+<footer class="foot">التصميم وجمع المحتوى: أ : دلال المطيري</footer>
+</main><script>
+const groups=[
+{title:'تجربة رذرفورد والنموذج النووي',qs:[
+['ما الجسيمات التي استخدمها رذرفورد في تجربته على صفيحة الذهب؟',['جسيمات ألفا الموجبة','إلكترونات سالبة','نيوترونات متعادلة'],0,'صحيح! استخدم رذرفورد جسيمات ألفا الموجبة.'],
+['لماذا مرّت معظم جسيمات ألفا عبر صفيحة الذهب دون انحراف؟',['لأن معظم حجم الذرة فراغ','لأن جسيمات ألفا متعادلة','لأن النواة سالبة'],0,'أحسنت! مرور معظمها يكشف أن معظم حجم الذرة فراغ.'],
+['ما سبب انحراف بعض جسيمات ألفا؟',['اقترابها من النواة الموجبة فتتنافر معها','انجذابها إلى النيوترونات','اصطدامها بإلكترون موجب'],0,'رائع! الشحنات الموجبة تتنافر عند الاقتراب.'],
+['ما الذي يفسر ارتداد عدد قليل جدًا من جسيمات ألفا؟',['اصطدامها بالنواة الصغيرة موجبة الشحنة','مرورها في فراغ الذرة','تجاذبها مع الإلكترونات'],0,'أحسنت! المقصود بالاصطدام هنا توجّه جسيم ألفا نحو النواة واقترابه الشديد منها؛ فيرتد بسبب التنافر الكهربائي، دون أن يلزم أن يلامسها.'],
+['ماذا استنتج رذرفورد عن شحنة النواة؟',['موجبة','سالبة','متعادلة دائمًا'],0,'ممتاز! استنتج رذرفورد أن النواة موجبة الشحنة.']]},
+{title:'الجسيمات الذرية وشحناتها',qs:[
+['ما شحنة البروتون؟',['موجبة (+)','سالبة (−)','متعادلة (٠)'],0,'أحسنت! البروتون موجب الشحنة.'],
+['ما شحنة النيوترون؟',['موجبة (+)','سالبة (−)','متعادلة (٠)'],2,'صحيح! النيوترون متعادل كهربائيًا.'],
+['ما شحنة الإلكترون؟',['موجبة (+)','سالبة (−)','متعادلة (٠)'],1,'رائع! الإلكترون سالب الشحنة.'],
+['أين توجد البروتونات والنيوترونات؟',['في النواة','في السحابة الإلكترونية','خارج الذرة'],0,'صحيح! البروتونات والنيوترونات مكوّنا النواة.'],
+['أين توجد الإلكترونات؟',['حول النواة','داخل النيوترونات','داخل البروتونات'],0,'أحسنت! توجد الإلكترونات في المنطقة المحيطة بالنواة.']]},
+{title:'التعادل والشحنة الكلية',qs:[
+['متى تكون الذرة متعادلة كهربائيًا؟',['عندما يتساوى عدد البروتونات والإلكترونات','عندما يتساوى عدد النيوترونات والإلكترونات','عندما لا تحتوي على بروتونات'],0,'ممتاز! الشحنات الموجبة والسالبة المتساوية تتعادل.'],
+['ذرة فيها ٥ بروتونات و٥ إلكترونات. ما شحنتها الكلية؟',['صفر؛ الذرة متعادلة','موجبة','سالبة'],0,'صحيح! عدد الشحنات الموجبة يساوي عدد الشحنات السالبة.'],
+['جسيم فيه ٨ بروتونات و١٠ إلكترونات. هل هي متعادلة؟',['لا، شحنتها سالبة','نعم، متعادلة','لا، شحنتها موجبة'],0,'أحسنت! الإلكترونات الزائدة تجعل الشحنة الكلية سالبة.'],
+['جسيم فيه ١٢ بروتونًا و١٠ إلكترونات. ما شحنتها؟',['موجبة؛ لأن البروتونات أكثر','سالبة؛ لأن الإلكترونات أكثر','متعادلة'],0,'رائع! زيادة البروتونات تجعل الشحنة الكلية موجبة.'],
+['أي الذرات الآتية متعادلة كهربائيًا؟',['٧ بروتونات و٧ إلكترونات','٦ بروتونات و٨ إلكترونات','٩ بروتونات و٨ إلكترونات'],0,'صحيح! الذرة المتعادلة لها أعداد متساوية من البروتونات والإلكترونات.']]},
+{title:'العدد الكتلي وحساب النيوترونات',qs:[
+['كيف نحسب العدد الكتلي؟',['عدد البروتونات + عدد النيوترونات','عدد البروتونات + عدد الإلكترونات','عدد النيوترونات − عدد البروتونات'],0,'أحسنت! العدد الكتلي هو مجموع البروتونات والنيوترونات.'],
+['العدد الكتلي لذرة ٢٠، وفي نواتها ١٥ بروتونًا. كم نيوترونًا فيها؟',['٥','١٥','٣٥'],0,'صحيح! عدد النيوترونات = ٢٠ − ١٥ = ٥.'],
+['العدد الكتلي ٢٣ وعدد البروتونات ١١. كم عدد النيوترونات؟',['١٢','١١','٣٤'],0,'ممتاز! ٢٣ − ١١ = ١٢ نيوترونًا.'],
+['ذرة فيها ٦ بروتونات و٨ نيوترونات. ما عددها الكتلي؟',['١٤','٢','٤٨'],0,'رائع! ٦ + ٨ = ١٤.'],
+['إذا كان العدد الكتلي ١٤ وعدد النيوترونات ٧، فكم بروتونًا في النواة؟',['٧','١٤','٢١'],0,'صحيح! عدد البروتونات = ١٤ − ٧ = ٧.'],
+['ذرة عددها الكتلي ١٩ وفيها ٩ بروتونات. كم نيوترونًا فيها؟',['١٠','٩','٢٨'],0,'أحسنت! ١٩ − ٩ = ١٠ نيوترونات.'],
+['ذرة فيها ١٥ بروتونًا و١٦ نيوترونًا. ما عددها الكتلي؟',['٣١','١٦','١'],0,'ممتاز! ١٥ + ١٦ = ٣١.']]},
+{title:'نموذج بور والسحابة الإلكترونية',qs:[
+['بماذا يرتبط نموذج بور؟',['مستويات طاقة محددة للإلكترونات حول النواة','وجود البروتونات خارج الذرة','وجود النيوترونات في السحابة'],0,'صحيح! وصف بور الإلكترونات في مستويات طاقة محددة.'],
+['ما المقصود بالسحابة الإلكترونية؟',['منطقة يُحتمل وجود الإلكترون فيها حول النواة','مسار دائري ثابت للإلكترون','منطقة توجد فيها البروتونات'],0,'أحسنت! السحابة تمثل منطقة احتمال وجود الإلكترونات.'],
+['هل يحدد نموذج السحابة مسارًا ثابتًا ودقيقًا للإلكترون؟',['لا، يصف مناطق احتمال وجوده','نعم، يحدد دائرة ثابتة','نعم، يضعه داخل النواة'],0,'بالضبط! السحابة تصف احتمال وجود الإلكترون ولا ترسم له مسارًا ثابتًا.'],
+['ماذا تعني المنطقة الأكثر كثافة في السحابة الإلكترونية؟',['احتمال أكبر لوجود الإلكترون فيها','وجود نيوترونات أكثر فيها','أنها جزء من النواة'],0,'رائع! الكثافة الأعلى تعني احتمالًا أكبر لوجود الإلكترون.'],
+['أي الجسيمات يُتوقع وجوده في السحابة الإلكترونية؟',['الإلكترون','البروتون','النيوترون'],0,'صحيح! السحابة الإلكترونية مرتبطة باحتمال وجود الإلكترونات.']]},
+{title:'حجم الذرة والنواة',qs:[
+['أين تتركز معظم كتلة الذرة؟',['في النواة','في الفراغ المحيط','في الإلكترونات وحدها'],0,'أحسنت! معظم الكتلة تتركز في النواة.'],
+['ما الوصف الأدق لحجم النواة مقارنةً بحجم الذرة؟',['النواة صغيرة جدًا ومعظم الذرة فراغ','النواة تشغل معظم حجم الذرة','النواة أكبر من الذرة'],0,'صحيح! النواة صغيرة جدًا مقارنةً بالذرة.'],
+['لماذا لا تُظهر رسومات الذرة حجم النواة بمقياسها الحقيقي؟',['لأن النواة أصغر بكثير من حجم الذرة','لأن الذرة لا تحتوي على نواة','لأن الإلكترونات داخل النواة'],0,'رائع! الرسوم تكبّر النواة للتوضيح؛ فهي صغيرة جدًا في الحقيقة.'] ]}
+];
+
+const $=id=>document.getElementById(id);
+const ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const shape=[
+'<path d="M9 46h41M32 27l22 9M36 52l20-6" stroke="#c56f23" stroke-width="3" stroke-linecap="round"/><circle cx="47" cy="21" r="14" fill="#ffe3ba" stroke="#a85717" stroke-width="2"/><text x="47" y="27" fill="#7f3915" font-size="19">α</text>',
+'<circle cx="32" cy="32" r="24" fill="#fcdada" stroke="#b04350" stroke-width="2"/><path d="M22 32h20M32 22v20" stroke="#9b2f41" stroke-width="4" stroke-linecap="round"/>',
+'<ellipse cx="32" cy="32" rx="28" ry="17" transform="rotate(-35 32 32)" stroke="#2777bd" fill="#d8edff" stroke-width="2"/><circle cx="32" cy="32" r="14" fill="#205e9c"/><path d="M26 32h12" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="53" cy="17" r="4" fill="#1e82d0"/>',
+'<circle cx="32" cy="32" r="24" fill="#e0ebee" stroke="#496c80" stroke-width="2"/><circle cx="32" cy="32" r="10" fill="none" stroke="#37586d" stroke-width="3"/>',
+'<ellipse cx="32" cy="32" rx="28" ry="22" fill="#e8e1fb"/><ellipse cx="32" cy="32" rx="19" ry="15" fill="#d2c3f3"/><path d="M10 34h.1M15 24h.1M24 39h.1M26 27h.1M32 32h.1M40 35h.1M46 26h.1M51 39h.1M37 23h.1M35 43h.1" stroke="#684b9d" stroke-width="4" stroke-linecap="round"/>',
+'<circle cx="32" cy="32" r="27" fill="#e1f3e9" stroke="#267455" stroke-width="2"/><circle cx="24" cy="26" r="10" fill="#df7280"/><circle cx="40" cy="26" r="10" fill="#a8bdc8"/><circle cx="32" cy="40" r="10" fill="#ef9097"/>'
+];
+function icon(i){return '<svg viewBox="0 0 64 64" aria-hidden="true" text-anchor="middle">'+shape[i]+'</svg>';}
+const labels=['ألفا','البروتون','الإلكترون','النيوترون','السحابة الإلكترونية','النواة'];
+
+const diagramQty=(p,n,e)=>({kind:'atom',p,n,e});
+const nuclideQuestions=[
+[1,'أي جسيم تدل عليه العلامة (+) داخل النواة في الرسم؟',['البروتون','النيوترون','الإلكترون'],0,'العلامة (+) داخل النواة تمثّل البروتون موجب الشحنة.',diagramQty(3,4,3)],
+[2,'هل الذرة المرسومة متعادلة كهربائيًا؟',['نعم، متعادلة','لا، شحنتها موجبة','لا، شحنتها سالبة'],0,'في الرسم ٣ بروتونات و٣ إلكترونات؛ لذلك الشحنة الكلية صفر.',diagramQty(3,4,3)],
+[2,'تأمّل الرسم. هل هذا الجسيم متعادل أم أيون؟',['أيون موجب','ذرة متعادلة','أيون سالب'],0,'يوجد ٤ بروتونات و٣ إلكترونات، فتكون الشحنة الكلية +١.',diagramQty(4,5,3)],
+[2,'ما الشحنة الكلية للجسيم في الرسم؟',['−١','صفر','+١'],0,'يوجد ٣ بروتونات و٤ إلكترونات. الإلكترون الزائد يجعل الشحنة الكلية −١.',diagramQty(3,4,4)],
+[2,'أي الرسمين يمثّل ذرة متعادلة كهربائيًا؟',['الرسم أ','الرسم ب','كلاهما'],0,'في الرسم أ يتساوى عدد البروتونات والإلكترونات (٤ لكلٍّ منهما). في ب يوجد ٤ بروتونات و٣ إلكترونات.',{kind:'pair',a:diagramQty(4,5,4),b:diagramQty(4,5,3)}],
+[3,'كم عدد البروتونات في نواة الذرة المرسومة؟',['٤','٥','٩'],0,'عدّ جسيمات (+) داخل النواة: عددها ٤.',diagramQty(4,5,4)],
+[3,'ما العدد الكتلي للذرة في الرسم؟',['٧','٤','١٠'],0,'العدد الكتلي = ٣ بروتونات + ٤ نيوترونات = ٧. لا تدخل الإلكترونات في الحساب.',diagramQty(3,4,3)],
+[3,'كم نيوترونًا يظهر داخل النواة في الرسم؟',['٣','٤','٧'],0,'النيوترونات هي الجسيمات ذات الرمز (٠) داخل النواة، وعددها ٣.',diagramQty(3,3,3)],
+[4,'أي نموذج يمثّله هذا الرسم؟',['نموذج السحابة الإلكترونية','نموذج بور','نموذج طومسون'],0,'في نموذج السحابة الإلكترونية يوضّح التظليل مناطق احتمال وجود الإلكترون، لا مسارًا دائريًا ثابتًا.',{kind:'cloud'}],
+[4,'أي نموذج يمثّله الرسم الذي يبيّن الإلكترونات في مستويات طاقة محدّدة؟',['نموذج بور','نموذج طومسون','نموذج السحابة الإلكترونية'],0,'الحلقات في نموذج بور تمثّل مستويات طاقة محدّدة. وهي هنا رسم تعليمي مبسّط.',diagramQty(3,4,3)]
+];
+for(const [g,...q] of nuclideQuestions)groups[g].qs.push(q);
+
+function pictures(figure){
+ if(!figure)return '';
+ const circle=(x,y,r,fill,stroke='none')=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="1.2"/>';
+ const ins=(x,y,r,fill,symbol)=>circle(x,y,r,fill)+'<text x="'+x+'" y="'+(y+4.4)+'" font-size="14" font-weight="800" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif">'+symbol+'</text>';
+ const shell=(inside,alt)=>'<svg viewBox="0 0 250 210" role="img" aria-label="'+alt+'" xmlns="http://www.w3.org/2000/svg">'+inside+'</svg>';
+ function draw(v){
+  const cx=125,cy=105;let content='';
+  if(v.kind==='cloud'){
+   content+='<defs><radialGradient id="probability"><stop stop-color="#7a57b5" stop-opacity=".65"/><stop offset=".47" stop-color="#a38ad0" stop-opacity=".32"/><stop offset="1" stop-color="#d9cdf3" stop-opacity="0"/></radialGradient></defs><circle cx="125" cy="105" r="99" fill="url(#probability)"/>';
+   for(let j=0;j<102;j++){const a=j*2.3999632297, r=96*((j+.5)/102)**1.58;content+=circle((cx+r*Math.cos(a)).toFixed(2),(cy+r*Math.sin(a)).toFixed(2),j%4===0?1.85:1.1,j%3===0?'#805cb5':'#b19bda');}
+   content+=circle(cx,cy,10,'#634698','#fff');
+   return shell(content,'نواة صغيرة تحيط بها منطقة من نقاط متناثرة تزداد كثافتها قرب المركز، دون حلقات أو مسارات ثابتة');
+  }
+  content+=circle(cx,cy,89,'none','#b3c8df')+circle(cx,cy,65,'none','#b3c8df')+circle(cx,cy,44,'#f0f3f7','#d3dfe9');
+  const order=[4,1,6,5,8,0,3,2,7];
+  for(let j=0;j<v.p+v.n;j++){const i=order[j],x=cx+(i%3-1)*22,y=cy+(Math.floor(i/3)-1)*22;content+=ins(x,y,10.2,j<v.p?'#aa344a':'#4a6475',j<v.p?'+':'٠');}
+  const angles=[-90,90,-30,150,-150,30,65,205];
+  for(let j=0;j<v.e;j++){const a=angles[j]*Math.PI/180,r=j<2?65:89;content+=ins((cx+r*Math.cos(a)).toFixed(2), (cy+r*Math.sin(a)).toFixed(2),9.5,'#165b9d','−');}
+  return shell(content,'نواة فيها '+v.p+' بروتونات و'+v.n+' نيوترونات، ويحيط بها '+v.e+' إلكترونات في مستويين مرسومين');
+ }
+ const legend='<figcaption class="diagram-legend"><span><b class="chip proton">+</b> بروتون</span><span><b class="chip neutron">٠</b> نيوترون</span><span><b class="chip electron">−</b> إلكترون</span></figcaption>';
+ if(figure.kind==='pair')return '<figure class="visual-q"><div class="diagram-pair"><div><span class="fig-tag">الرسم أ</span>'+draw(figure.a)+'</div><div><span class="fig-tag">الرسم ب</span>'+draw(figure.b)+'</div></div>'+legend+'</figure>';
+ return '<figure class="visual-q one-v">'+draw(figure)+(figure.kind==='atom'?legend:'')+'</figure>';
+}
+
+const total=groups.reduce((a,g)=>a+g.qs.length,0);
+const make=(tag,text)=>{const el=document.createElement(tag);if(text!==undefined)el.textContent=text;return el;};
+let states,active=0,step=0;
+function newRound(){states=groups.map(g=>g.qs.map(q=>{const order=q[1].map((_,i)=>i);for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}return {tried:new Set(),solved:false,order};}));}
+function update(){const done=states.flat().filter(s=>s.solved).length;$('score').textContent=ar(done)+' / '+ar(total)+' إجابة صحيحة';$('bar').value=done;$('win').hidden=done!==total;$('reset').hidden=!done;}
+function button(label,fn,cls='action'){const b=make('button',label);b.className=cls;b.onclick=fn;return b;}
+function map(focus=true){
+ $('play').hidden=true;$('map').hidden=false;$('grid').replaceChildren();
+ groups.forEach((g,i)=>{
+ const done=states[i].filter(s=>s.solved).length;
+ const b=button('',()=>{active=i;const first=states[i].findIndex(s=>!s.solved);step=first<0?0:first;render();},'station'+(done===g.qs.length?' done':''));
+ b.innerHTML=icon(i);b.append(make('strong',labels[i]),make('span',g.title),make('span',g.qs.some(q=>q[4])?'تشمل أسئلة مصوّرة':''),make('span',done===g.qs.length?'✓ المحطة مكتملة':ar(done)+' / '+ar(g.qs.length)+' أسئلة'));$('grid').append(b);
+ });update();if(focus)$('mapTitle').focus();
+}
+function render(){
+ const g=groups[active],q=g.qs[step],s=states[active][step],panel=$('play');
+ $('map').hidden=true;panel.hidden=false;panel.replaceChildren();
+ const label=make('div');label.className='pel';label.innerHTML=icon(active);label.append(make('strong',labels[active]+' · '+g.title));panel.append(label);
+ const numeral=make('p','السؤال '+ar(step+1)+' من '+ar(g.qs.length));numeral.className='qnum';panel.append(numeral);
+ const title=make('h2',q[0]);title.id='questionTitle';title.tabIndex=-1;panel.append(title);if(q[4]){const visual=make("div");visual.innerHTML=pictures(q[4]);panel.append(visual);}
+ const opts=make('div');opts.className='options';const fb=make('p');fb.className='feedback';fb.setAttribute('role','status');
+ const controls=make('div');controls.className='controls';
+ const last=step===g.qs.length-1;const next=button(last?'المحطة التالية':'السؤال التالي',()=>{if(last){active++;step=0;}else step++;render();},'action primary');
+ next.hidden=!s.solved||(last&&active===groups.length-1);
+ const prev=button('السؤال السابق',()=>{step--;render();});prev.hidden=step===0;
+ const back=button('المحطات',()=>map(),step===g.qs.length-1?'action primary':'action');
+ for(const answer of s.order){
+ const b=button(q[1][answer],()=>{
+ if(s.solved||s.tried.has(answer))return;
+ if(answer===q[2]){
+ s.solved=true;fb.classList.remove('retry');fb.textContent='✓ '+q[3];b.classList.add('good');for(const el of opts.children)el.disabled=true;
+ update();
+ next.hidden=last&&active===groups.length-1;
+ if(step===g.qs.length-1&&states[active].every(x=>x.solved))fb.textContent+=' اكتملت المحطة!';
+ (next.hidden?back:next).focus({preventScroll:true});
+ }else{
+ s.tried.add(answer);b.classList.add('bad');b.disabled=true;fb.classList.add('retry');fb.textContent='ليست الإجابة الصحيحة. جرّب اختيارًا آخر.';[...opts.children].find(el=>!el.disabled)?.focus({preventScroll:true});
+ }
+ },'option');
+ b.disabled=s.solved||s.tried.has(answer);
+ if(s.tried.has(answer))b.classList.add('bad');if(s.solved&&answer===q[2])b.classList.add('good');opts.append(b);
+ }
+ if(s.solved)fb.textContent='✓ '+q[3];controls.append(next,prev,back);panel.append(opts,fb,controls);title.focus({preventScroll:true});if(title.getBoundingClientRect().top<0||title.getBoundingClientRect().top>window.innerHeight*.8)panel.scrollIntoView({block:'start'});
+}
+$('reset').onclick=()=>{newRound();active=0;step=0;render();update();};newRound();render();update();
+</script></body></html>
